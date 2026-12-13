@@ -80,11 +80,17 @@ Plan B costs $30 \cdot 10 = 300$ coins, the same as Plan A.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T15:46:25.322Z  
+**Submitted:** 2026-12-13T15:48:52.638Z  
 
 ```py
 # cook your dish here
-
+F, C, G = map(int, input().split())
+if F < C * G:
+    print("A")
+elif F > C * G:
+    print("B")
+else:
+    print("EQUAL")
 ```
 
 ---
